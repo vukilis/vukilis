@@ -75,9 +75,9 @@
 ### 👷 Check out what I'm currently working on
 
 - [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
+- [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
 - [vukilis/oh-my-windows-terminal](https://github.com/vukilis/oh-my-windows-terminal) - My stylish PowerShell profile
 - [vukilis/vukiterm](https://github.com/vukilis/vukiterm) - My favourite terminals with implementation of ZSH shell
-- [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
 - [vukilis/vukilis-dotfiles](https://github.com/vukilis/vukilis-dotfiles) - my linux dotfiles 
 ### 🌱 My latest projects
 
