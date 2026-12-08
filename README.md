@@ -74,18 +74,18 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
+- [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
 - [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
-- [vukilis/oh-my-windows-terminal](https://github.com/vukilis/oh-my-windows-terminal) - My stylish PowerShell profile
+- [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
 - [vukilis/vukiterm](https://github.com/vukilis/vukiterm) - My favourite terminals with implementation of ZSH shell
-- [vukilis/vukilis-dotfiles](https://github.com/vukilis/vukilis-dotfiles) - my linux dotfiles 
+- [vukilis/oh-my-windows-terminal](https://github.com/vukilis/oh-my-windows-terminal) - My stylish PowerShell profile
 ### 🌱 My latest projects
 
+- [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
 - [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
 - [vukilis/docker-ninja](https://github.com/vukilis/docker-ninja) - Docker Ninja —  Master your container universe with perfectly crafted stacks for any application — all in one place
 - [vukilis/ArchSetup](https://github.com/vukilis/ArchSetup) - My setup for Arch
 - [vukilis/homelab](https://github.com/vukilis/homelab) - My homelab documentation/configuration files
-- [vukilis/openSUSE-Tumbleweed](https://github.com/vukilis/openSUSE-Tumbleweed) - My setup for openSUSE Tumbleweed
 ### 📰 Recent Blog Posts
 
 - [My DWM and Picom Setup](https://vukilis.com/blog/2026/my-dwm-and-picom-setup/) - A technical breakdown of my dwm window manager and Picom compositor setup on Linux, including keybindings, blur rules...
