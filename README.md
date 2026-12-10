@@ -75,8 +75,8 @@
 ### 👷 Check out what I'm currently working on
 
 - [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
-- [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
 - [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
+- [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
 - [vukilis/vukiterm](https://github.com/vukilis/vukiterm) - My favourite terminals with implementation of ZSH shell
 - [vukilis/oh-my-windows-terminal](https://github.com/vukilis/oh-my-windows-terminal) - My stylish PowerShell profile
 ### 🌱 My latest projects
