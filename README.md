@@ -74,10 +74,10 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [vukilis/homelab](https://github.com/vukilis/homelab) - My homelab documentation/configuration files
-- [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
-- [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
 - [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
+- [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
+- [vukilis/homelab](https://github.com/vukilis/homelab) - My homelab documentation/configuration files
+- [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
 - [vukilis/oh-my-windows-terminal](https://github.com/vukilis/oh-my-windows-terminal) - My stylish PowerShell profile
 ### 🌱 My latest projects
 
