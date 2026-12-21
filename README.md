@@ -88,8 +88,8 @@
 - [vukilis/homelab](https://github.com/vukilis/homelab) - My homelab documentation/configuration files
 ### 📰 Recent Blog Posts
 
+- [BeDocu: Your New Favourite Wiki](https://vukilis.com/blog/2026/bedocu-your-new-favourite-wiki/) - BeDocu is a fast, self-hosted wiki that keeps every note as plain Markdown on your own server, in one ~25 MB container.
 - [My DWM and Picom Setup](https://vukilis.com/blog/2026/my-dwm-and-picom-setup/) - A technical breakdown of my dwm window manager and Picom compositor setup on Linux, including keybindings, blur rules...
 - [Switching from X11 to XLibre on Arch Linux](https://vukilis.com/blog/2026/switching-from-x11-to-xlibre-on-arch-linux/) - Complete migration guide from X11 to XLibre on Arch Linux with security and performance benefits.
 - [Ollama Installation on Linux](https://vukilis.com/blog/2026/ollama-installation-on-linux/) - Complete guide to install and run Ollama on Linux with systemd service management, NVIDIA GPU acceleration, and model...
 - [Automating My Homelab with Ansible](https://vukilis.com/blog/2026/automating-my-homelab-with-ansible/) - How I replaced manual server tweaks with Ansible playbooks to bootstrap and harden VMs and LXC containers on Proxmox ...
-- [Running Game Trainers and Mods on Linux via Proton](https://vukilis.com/blog/2026/running-game-trainers-and-mods-on-linux-via-proton/) - Step-by-step guide to run Windows game trainers and mods on Linux using Proton via Steam launch options.
