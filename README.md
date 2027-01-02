@@ -75,17 +75,17 @@
 ### 👷 Check out what I'm currently working on
 
 - [vukilis/vukilis-dotfiles](https://github.com/vukilis/vukilis-dotfiles) - my linux dotfiles 
+- [vukilis/bedocu-web](https://github.com/vukilis/bedocu-web) - This is website for BeDocu wiki application
 - [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
 - [vukilis/Windows11-Optimizer-Debloater](https://github.com/vukilis/Windows11-Optimizer-Debloater) - Windows Utility - Install, Tweaks, Fixes and Updates
 - [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
-- [vukilis/homelab](https://github.com/vukilis/homelab) - My homelab documentation/configuration files
 ### 🌱 My latest projects
 
+- [vukilis/bedocu-web](https://github.com/vukilis/bedocu-web) - This is website for BeDocu wiki application
 - [vukilis/bedocu](https://github.com/vukilis/bedocu) - BeDocu is a self-hosted web app for writing project documentation in Markdown
 - [vukilis/website](https://github.com/vukilis/website) - My ASTRO website that I use to document all my work, store a different guides and how-to articles
 - [vukilis/docker-ninja](https://github.com/vukilis/docker-ninja) - Docker Ninja —  Master your container universe with perfectly crafted stacks for any application — all in one place
 - [vukilis/ArchSetup](https://github.com/vukilis/ArchSetup) - My setup for Arch
-- [vukilis/homelab](https://github.com/vukilis/homelab) - My homelab documentation/configuration files
 ### 📰 Recent Blog Posts
 
 - [BeDocu: Your New Favourite Wiki](https://vukilis.com/blog/2026/bedocu-your-new-favourite-wiki/) - BeDocu is a fast, self-hosted wiki that keeps every note as plain Markdown on your own server, in one ~25 MB container.
